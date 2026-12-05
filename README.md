@@ -463,33 +463,13 @@ This section is intentionally transparent: it distinguishes what the current cod
 - **Automated tests:** the repository currently has no test suite configured. Add unit and integration tests for authentication, authorization, balance calculations, duplicate requests, and transaction rollback.
 - **Production configuration:** add request rate limiting, structured logging, security headers, CORS policy where needed, monitoring, and secret management.
 
-## Roadmap
-
-Potential next steps to evolve the project:
-
-- [ ] Add automated unit and integration tests
-- [ ] Add request validation and centralized error handling
-- [ ] Enforce source-account ownership on transfers
-- [ ] Harden transaction rollback and session cleanup
-- [ ] Make idempotency safe under concurrent requests
-- [ ] Add concurrency-safe balance checks
-- [ ] Add secure cookie configuration and refresh-token strategy
-- [ ] Add transaction history and account statement endpoints
-- [ ] Add pagination and filtering for transaction history
-- [ ] Add an email outbox or background job queue
-- [ ] Add Docker configuration and CI workflow
-- [ ] Publish an OpenAPI/Swagger specification
-
----
 
 ## Author
 
-**Your Name**  
-Aspiring Software Developer | Backend Engineering
+**Vansh**  
+Backend Dev
 
-- GitHub: <your-github-profile>
-- LinkedIn: <your-linkedin-profile>
-- Email: <your-contact-email>
+- GitHub: vanshgotit
 
 If you find this project interesting, feel free to explore the code and share feedback.
 
